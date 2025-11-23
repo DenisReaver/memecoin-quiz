@@ -1,1 +1,52 @@
-export const questions = [  {    id: 1,    question: "Что ты делаешь, когда видишь +100% за час?",    answers: [      { text: "Фомо влетаю всем стеком! ??", points: { degen: 3, tren: 1 } },      { text: "Шортю на 50x, ха-ха", points: { based: 3, rug: 1 } },      { text: "Пишу 'bearish' и иду спать", points: { normie: 3, lambo: -1 } },      { text: "Создаю свой коин за 5 мин", points: { brainrot: 3, alpha: 1 } },    ],  },  {    id: 2,    question: "Твой любимый инструмент на Farcaster?",    answers: [      { text: "Warpcast 24/7, без сна", points: { degen: 2, brainrot: 2 } },      { text: "Neynar API для ботов", points: { alpha: 3, based: 1 } },      { text: "Просто скроллю мемы", points: { normie: 2, tren: 2 } },      { text: "Свой Frame с вирусом", points: { rug: 3, lambo: 1 } },    ],  },  {    id: 3,    question: "Сколько у тебя кошельков?",    answers: [      { text: "47, один на каждый мем", points: { degen: 3, brainrot: 1 } },      { text: "Один, но с seed в голове", points: { based: 3, alpha: 1 } },      { text: "Что такое кошелёк? ??", points: { normie: 3 } },      { text: "Ноль, я только держу", points: { lambo: 3, rug: -1 } },    ],  },  {    id: 4,    question: "Wen moon?",    answers: [      { text: "Вчера! Где мой ламбо?", points: { tren: 3, lambo: 2 } },      { text: "Никогда, но держу", points: { based: 3 } },      { text: "Что такое moon?", points: { normie: 3 } },      { text: "После моего rug'а", points: { rug: 3, brainrot: 1 } },    ],  },  {    id: 5,    question: "Твой идеальный день в крипте?",    answers: [      { text: "Снайпить новые мемы на 100x", points: { degen: 3, alpha: 2 } },      { text: "Читать whitepaper'ы", points: { alpha: 3, based: 1 } },      { text: "Игнорить и смотреть Netflix", points: { normie: 3 } },      { text: "Запустить scam и свалить", points: { rug: 3, brainrot: 2 } },    ],  },];
+export const questions = [
+  {
+    id: 1,
+    question: "Р§С‚Рѕ С‚С‹ РґРµР»Р°РµС€СЊ, РєРѕРіРґР° РІРёРґРёС€СЊ +100% Р·Р° С‡Р°СЃ?",
+    answers: [
+      { text: "Р¤РѕРјРѕ РІР»РµС‚Р°СЋ РІСЃРµРј СЃС‚РµРєРѕРј! рџљЂ", points: { degen: 3, tren: 1 } },
+      { text: "РЁРѕСЂС‚СЋ РЅР° 50x, С…Р°-С…Р°", points: { based: 3, rug: 1 } },
+      { text: "РџРёС€Сѓ 'bearish' Рё РёРґСѓ СЃРїР°С‚СЊ", points: { normie: 3, lambo: -1 } },
+      { text: "РЎРѕР·РґР°СЋ СЃРІРѕР№ РєРѕРёРЅ Р·Р° 5 РјРёРЅ", points: { brainrot: 3, alpha: 1 } },
+    ],
+  },
+  {
+    id: 2,
+    question: "РўРІРѕР№ Р»СЋР±РёРјС‹Р№ РёРЅСЃС‚СЂСѓРјРµРЅС‚ РЅР° Farcaster?",
+    answers: [
+      { text: "Warpcast 24/7, Р±РµР· СЃРЅР°", points: { degen: 2, brainrot: 2 } },
+      { text: "Neynar API РґР»СЏ Р±РѕС‚РѕРІ", points: { alpha: 3, based: 1 } },
+      { text: "РџСЂРѕСЃС‚Рѕ СЃРєСЂРѕР»Р»СЋ РјРµРјС‹", points: { normie: 2, tren: 2 } },
+      { text: "РЎРІРѕР№ Frame СЃ РІРёСЂСѓСЃРѕРј", points: { rug: 3, lambo: 1 } },
+    ],
+  },
+  {
+    id: 3,
+    question: "РЎРєРѕР»СЊРєРѕ Сѓ С‚РµР±СЏ РєРѕС€РµР»СЊРєРѕРІ?",
+    answers: [
+      { text: "47, РѕРґРёРЅ РЅР° РєР°Р¶РґС‹Р№ РјРµРј", points: { degen: 3, brainrot: 1 } },
+      { text: "РћРґРёРЅ, РЅРѕ СЃ seed РІ РіРѕР»РѕРІРµ", points: { based: 3, alpha: 1 } },
+      { text: "Р§С‚Рѕ С‚Р°РєРѕРµ РєРѕС€РµР»С‘Рє? рџ…", points: { normie: 3 } },
+      { text: "РќРѕР»СЊ, СЏ С‚РѕР»СЊРєРѕ РґРµСЂР¶Сѓ", points: { lambo: 3, rug: -1 } },
+    ],
+  },
+  {
+    id: 4,
+    question: "Wen moon?",
+    answers: [
+      { text: "Р’С‡РµСЂР°! Р“РґРµ РјРѕР№ Р»Р°РјР±Рѕ?", points: { tren: 3, lambo: 2 } },
+      { text: "РќРёРєРѕРіРґР°, РЅРѕ РґРµСЂР¶Сѓ", points: { based: 3 } },
+      { text: "Р§С‚Рѕ С‚Р°РєРѕРµ moon?", points: { normie: 3 } },
+      { text: "РџРѕСЃР»Рµ РјРѕРµРіРѕ rug'Р°", points: { rug: 3, brainrot: 1 } },
+    ],
+  },
+  {
+    id: 5,
+    question: "РўРІРѕР№ РёРґРµР°Р»СЊРЅС‹Р№ РґРµРЅСЊ РІ РєСЂРёРїС‚Рµ?",
+    answers: [
+      { text: "РЎРЅР°Р№РїРёС‚СЊ РЅРѕРІС‹Рµ РјРµРјС‹ РЅР° 100x", points: { degen: 3, alpha: 2 } },
+      { text: "Р§РёС‚Р°С‚СЊ whitepaper'С‹", points: { alpha: 3, based: 1 } },
+      { text: "РРіРЅРѕСЂРёС‚СЊ Рё СЃРјРѕС‚СЂРµС‚СЊ Netflix", points: { normie: 3 } },
+      { text: "Р—Р°РїСѓСЃС‚РёС‚СЊ scam Рё СЃРІР°Р»РёС‚СЊ", points: { rug: 3, brainrot: 2 } },
+    ],
+  },
+];
